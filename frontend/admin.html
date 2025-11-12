@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <title>Urban Desi - Kitchen Dashboard</title>
+  <link rel='stylesheet' href='css/style.css'>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fffdf6;
+      margin: 0;
+      color: #333;
+    }
+
+    h1 {
+      background: #ff7043;
+      color: white;
+      padding: 15px 0;
+      border-radius: 0 0 20px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    .center {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    #refresh {
+      background: #43a047;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 15px;
+      transition: 0.2s;
+    }
+
+    #refresh:hover {
+      background: #2e7d32;
+    }
+
+    #updated-time {
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    #orders {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .order-card {
+      background: #fff8e1;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: left;
+      box-shadow: 0 3px 5px rgba(0,0,0,0.15);
+      transition: 0.2s;
+    }
+
+    .order-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .status-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 15px;
+      font-size: 13px;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 10px;
+    }
+
+    .status-PLACED { background: #ff7043; }
+    .status-MAKING { background: #ffb300; }
+    .status-SERVED { background: #43a047; }
+
+    .order-buttons {
+      margin-top: 10px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .order-buttons button {
+      flex: 1;
+      border: none;
+      border-radius: 6px;
+      padding: 6px;
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .btn-making { background: #ffa726; }
+    .btn-served { background: #4caf50; }
+    .btn-items { background: #29b6f6; }
+
+    .order-buttons button:hover {
+      opacity: 0.8;
+    }
+
+    .items-list {
+      background: #fff;
+      border-radius: 6px;
+      padding: 6px 10px;
+      margin-top: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class='center'>
+    <h1>🍳 Urban Desi Kitchen Dashboard</h1>
+    <button id='refresh'>🔄 Refresh Orders</button>
+    <p id="updated-time">Updated: --:--:--</p>
+    <div id='orders'></div>
+  </div>
+  <script src='js/admin.js'></script>
+</body>
+</html>
